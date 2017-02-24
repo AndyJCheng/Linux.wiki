@@ -1,0 +1,1 @@
+awk 'NR==5{PRINT$2}' filename

@@ -7,7 +7,7 @@ git push -u origin master
 git checkout branchname 切换分支
 git branch -r 查看远程分支
 
-git pull 获取最新的代码到本地
+!https://segmentfault.com/img/bVtnx7/view(git)!git pull 获取最新的代码到本地
 
 git log  
 git log -2 -p 查看最新两次提交记录

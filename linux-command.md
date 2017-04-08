@@ -10,3 +10,7 @@ SSH建立
 ssh-keygen -t rsa
 
 ssh-copy-id "-p 端口号 name@machine"
+
+ping  www.baidu.com
+-c ping的次数
+-q 只显示结果

@@ -5,3 +5,8 @@ ls /tmp | grep -E '^[0-9 | abefd]+' | xargs rm -rf
 ### look folder space
 df -h | grep "/tmp"
 
+SSH建立
+
+ssh-keygen -t rsa
+
+ssh-copy-id "-p 端口号 name@machine"

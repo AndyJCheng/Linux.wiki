@@ -7,7 +7,6 @@
 　expect "yes/no"  
 　send "yes\r"  
 　expect "password:"  
-　send "$password\r"  
-　　
-　expect eof
-./*.sh
+　send "$password\r"  　
+　expect eof  
+  ./*.sh

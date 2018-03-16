@@ -7,6 +7,11 @@
 　expect "yes/no"  
 　send "yes\r"  
 　expect "password:"  
-　send "$password\r"  　
+　send "$password\r" 
+ 　if { $hostname != "hkg3vl5593s.hk.hsbc" } {
+  send "scp /appvol/WLP85/$instance/logs/camel.route.log u43992068@hkl104311.hk.hsbc:/tmp/logs\r";
+} else {
+  send "scp /opt/IBM/WLP85/usr/servers/$instance/logs/camel.route.log u43992068@hkl104311.hk.hsbc:/tmp/logs\r";
+}
 　expect eof  
   ./*.sh

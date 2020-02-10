@@ -1,4 +1,7 @@
+```sh
 sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak  
+```
+### sources.list
 deb http://mirrors.aliyun.com/ubuntu/ bionic main restricted universe multiverse
 deb-src http://mirrors.aliyun.com/ubuntu/ bionic main restricted universe multiverse
 
@@ -13,5 +16,6 @@ deb-src http://mirrors.aliyun.com/ubuntu/ bionic-proposed main restricted univer
 
 deb http://mirrors.aliyun.com/ubuntu/ bionic-backports main restricted universe multiverse
 deb-src http://mirrors.aliyun.com/ubuntu/ bionic-backports main restricted universe multiverse
-
+```sh
 sudo apt-get update && sudo apt-get upgrade
+```
